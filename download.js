@@ -2,7 +2,7 @@
  * @license
  * MIT License
  *
- * Copyright (c) 2026 Your Name / GitHub Username
+ * Copyright (c) 2026 84CK3ND-8055-4R1N
  *
  * Permission is hereby granted, free of charge, to any person obtaining a copy
  * of this software and associated documentation files (the "Software"), to deal
@@ -157,13 +157,13 @@ async function main() {
 
     await fs.mkdir(TARGET_DIR, { recursive: true });
     
-    console.log(`\n${COLORS.bright}${COLORS.blue}📁 Target Folder:${COLORS.reset} ${COLORS.dim}${TARGET_DIR}${COLORS.reset}`);
-    console.log(`${COLORS.bright}${COLORS.green}🚀 Launching parallel engine for ${totalFiles} target payload(s)...${COLORS.reset}\n`);
+    console.log(`\n${COLORS.bright}${COLORS.blue}[84CK3ND-8055-4R1N Platform] Target Path:${COLORS.reset} ${COLORS.dim}${TARGET_DIR}${COLORS.reset}`);
+    console.log(`${COLORS.bright}${COLORS.green}[84CK3ND-8055-4R1N Platform] Spawning async pipelines for ${totalFiles} parallel worker streams...${COLORS.reset}\n`);
 
     // Pre-allocates tracking schema properties inside memory for accurate rendering dimensions.
     for (let i = 0; i < totalFiles; i++) {
         downloadStates.push({
-            filename: `Connecting to link ${i + 1}...`,
+            filename: `Establishing stream connection ${i + 1}...`,
             downloadedBytes: 0,
             totalBytes: 0,
             status: 'downloading',
@@ -188,7 +188,7 @@ async function main() {
     // Restores standard terminal behavior once operations reach completion.
     process.stdout.write('\x1b[?25h');
 
-    console.log(`\n${COLORS.green}${COLORS.bright}✨ Task complete! All files processed without conflicts.${COLORS.reset}\n`);
+    console.log(`\n${COLORS.green}${COLORS.bright}[84CK3ND-8055-4R1N Platform] Execution complete. All stream data successfully synchronized.${COLORS.reset}\n`);
 }
 
 main();
